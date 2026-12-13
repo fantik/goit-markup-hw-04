@@ -55,7 +55,7 @@
 
 .footer-social-link:hover,
 .footer-social-link:focus {
-  background-color: var(--ocean);
+  background-color: var(--green);
 }
 
 .footer-social-icon {
